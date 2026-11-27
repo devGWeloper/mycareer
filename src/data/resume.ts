@@ -209,7 +209,7 @@ export const resume: Resume = {
           label: "2020.03 – 2020.12 · 신규 양산 FAB MES 구축",
           points: [
             "Legacy Workflow 기반 MES를 Service 구조로 Refactoring",
-            "반도체 공정 · 생산 간 주요 트랜잭션 개발 (FutureHold · Reticle Defect · ChangeSpec 등 WIP 이벤트)",
+            "생산 · 품질 관리 핵심 트랜잭션 개발 (공정 Hold · 스펙 변경 · 불량 처리 등)",
             "QA Test를 통한 소스 품질 증대",
           ],
         },
@@ -217,8 +217,8 @@ export const resume: Resume = {
           label: "2021.01 – 2021.12 · 구조개선 / 고도화",
           points: [
             "MES 소스 구조 최적화, 비즈니스 도메인 분류 · API 재정립",
-            "LotTracking 핵심 이벤트 공정종료 고도화, 공정시작 설계 · 개발",
-            "MES Slim화 · Layer 분리 등 용인 클러스터向 MES 개발",
+            "생산 이력 추적 핵심 이벤트 공정종료 고도화, 공정시작 설계 · 개발",
+            "용인 클러스터 대상 MES 경량화 · Layer 분리 구조 개발",
           ],
         },
       ],
@@ -243,7 +243,7 @@ export const resume: Resume = {
             "장애 대응, 개발 건 할당, MES 개선 포인트 제시 등 고객사 소통 창구",
             "고객사 ↔ 개발자 간 현장 대리인으로 일정 조율",
             "제조 현장 VOC 실시간 분석 · 오류 개선",
-            "랏 투입 시 튀는 모니터링 지표를 사전 파악해 선제 조치, 지표 정상화",
+            "생산 투입 시 이상 모니터링 지표를 사전 파악해 선제 조치, 지표 정상화",
           ],
         },
         {
@@ -251,7 +251,7 @@ export const resume: Resume = {
           points: [
             "EUV 장비 도입에 따른 신규 기능 개발, 장비 · 반송 · 스케줄링 시스템 연동 시나리오 개발",
             "FMS · 스케줄링 · 장비 시스템 담당자와 신규 기능 Spec 정의, 운영 환경 테스트",
-            "기존 FAB 추가 기능의 신규 FAB 횡전개 개발",
+            "기존 FAB 기능의 신규 FAB 확대 적용 개발",
             "React · Spring Boot 기반 개발관리 웹 운영, Jenkins CI/CD 구축",
           ],
         },
@@ -292,7 +292,7 @@ export const resume: Resume = {
           points: [
             "MES 실행 Agent: 자연어 요청으로 Legacy MES 실행",
             "기준정보 셋업 가이드 Agent: 제조 도메인 특화 RAG (Hybrid Search · Reranker)",
-            "DT 사용자용 MES 로그 분석 Agent, Multi-Agent Workflow 설계 · 구현",
+            "MES 로그 분석 Agent, Multi-Agent Workflow 설계 · 구현",
             "최신 의사결정 모델 즉시 적용으로 응답 레이턴시 단축",
           ],
         },
@@ -300,7 +300,7 @@ export const resume: Resume = {
           label: "MES Tool 프레임워크",
           points: [
             "MES 기능을 Agent가 호출하는 MCP Tool로 개발 → MES 화면 접속 없이 AI로 MES를 실행하는 업무 방식으로 전환",
-            "개발자별로 따로 만들던 기능을 표준 규격으로 등록하는 사내 MCP Tool 플랫폼向 프레임워크 구축, 타 Agent에서 재사용",
+            "개발자별로 따로 만들던 기능을 표준 규격으로 등록하는 사내 MCP Tool 플랫폼용 프레임워크 구축, 타 Agent에서 재사용",
             "Tool 개발자 협업, Tool 개발 표준 · 운영 전략 수립",
           ],
         },
@@ -489,7 +489,7 @@ export const resume: Resume = {
     {
       code: "MFG",
       category: "Manufacturing",
-      items: ["제조 MES 구축 · 운영", "LotTracking · QTime · WIP 이벤트", "반송 · 장비 · 스케줄링 연계", "기준정보", "반도체 FAB · EUV 장비 시나리오", "24/7 장애 대응"],
+      items: ["제조 MES 구축 · 운영", "생산 이력 추적 · 공정 이벤트", "반송 · 장비 · 스케줄링 연계", "기준정보", "반도체 FAB · EUV 장비 시나리오", "24/7 장애 대응"],
     },
     {
       code: "AI",
@@ -559,7 +559,7 @@ export const resume: Resume = {
     {
       year: "2025",
       title: "AI 아이디어 제안 · PoC",
-      description: "엔지니어 의사결정 화면 AI UX, Pulling · 스마트 계측 등 Rule Base 업무의 AI 전환 아이디어 제안 · PoC, AI 기반 Web MES 구현",
+      description: "엔지니어 의사결정 화면 AI UX, 생산 투입 · 계측 등 Rule Base 업무의 AI 전환 아이디어 제안 · PoC, AI 기반 Web MES 구현",
     },
     {
       title: "SK hynix 연구회 · Spring AI",
