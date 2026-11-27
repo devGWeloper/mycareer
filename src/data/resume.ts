@@ -113,6 +113,8 @@ export const resume: Resume = {
     { time: "2025.09", type: "TRANSFORM", message: "제조 AI Agent Project Leader", tone: "violet" },
     { time: "2026.04", type: "RELEASE", message: "기준정보 가이드 Agent 베타 · 2개월 단축", tone: "violet" },
     { time: "2026.05", type: "RELEASE", message: "MES 실행 AI Agent 오픈 · 3개월 단축", tone: "violet" },
+    { time: "2026", type: "AWARD", message: "SK hynix 청주 FAB AI 활용 사례 대상 · MES 실행 AI Agent", tone: "green" },
+    { time: "2026", type: "AWARD", message: "SK AX 본부 Recognition 개인 수상", tone: "green" },
     { time: "2026 H2", type: "RELEASE", message: "MES Tool 프레임워크 구축 · Agent 공용 MES 실행 Tool 표준화", tone: "violet" },
     { time: "NOW", type: "STATUS", message: "현장 엔지니어 1,500+ · 누적 요청 50,000+ · 20 FTE/yr", tone: "green" },
   ],
@@ -318,7 +320,7 @@ export const resume: Resume = {
           ],
         },
       ],
-      results: ["현장 엔지니어 1,500명+", "누적 요청 50,000건+", "연간 20 FTE 절감", "전사 Agent 플랫폼 구독 2위", "제조기술 임원 · SK AX CEO 보고", "부문 AI 생산성 CoE장 · PMO"],
+      results: ["현장 엔지니어 1,500명+", "누적 요청 50,000건+", "연간 20 FTE 절감", "전사 Agent 플랫폼 구독 2위", "SK hynix 청주 FAB AI 활용 사례 대상", "제조기술 임원 · SK AX CEO 보고", "부문 AI 생산성 CoE장 · PMO"],
       tech: ["LangGraph", "LangChain", "RAG", "MCP", "FastMCP", "A2A", "FastAPI", "Next.js", "Claude Code", "Codex"],
     },
   ],
@@ -533,6 +535,16 @@ export const resume: Resume = {
   ],
 
   activities: [
+    {
+      year: "2026",
+      title: "SK hynix 청주 FAB AI 활용 사례 대상",
+      description: "MES 실행 AI Agent로 SK hynix 청주 FAB 업무 AI 활용 사례 대상 수상",
+    },
+    {
+      year: "2026",
+      title: "SK AX 본부 Recognition 개인 수상",
+      description: "본부 단위 개인 성과 포상(Recognition) 선정",
+    },
     {
       year: "2024",
       title: "팀 제안 경진대회 1위",
